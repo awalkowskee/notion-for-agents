@@ -1,0 +1,8 @@
+<svg width="2595" height="2020" viewBox="0 0 2595 2020" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M2228.59 1959.5V1565H2534.5V1055.5H1667.5V1565H1983.49V1959.5H569.133V902H60.5L1395.5 60L2339 663.5" stroke="black" stroke-width="120" stroke-linecap="round" stroke-linejoin="round"/>
+<mask id="path-2-inside-1_29_139" fill="white">
+<rect x="758" y="877" width="705" height="552" rx="80"/>
+</mask>
+<rect x="758" y="877" width="705" height="552" rx="80" stroke="black" stroke-width="180" stroke-linejoin="round" mask="url(#path-2-inside-1_29_139)"/>
+<path d="M1115 924V1383M809 1153.5H1055H1463" stroke="black" stroke-width="90"/>
+</svg>
